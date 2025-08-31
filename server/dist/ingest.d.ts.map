@@ -1,1 +1,1 @@
-{"version":3,"file":"ingest.d.ts","sourceRoot":"","sources":["../src/ingest.ts"],"names":[],"mappings":"AAGA,eAAO,MAAM,OAAO,GAAQ,MAAK,MAAM,KAAE,OAAO,CAAC,MAAM,CAStD,CAAA"}
+{"version":3,"file":"ingest.d.ts","sourceRoot":"","sources":["../src/ingest.ts"],"names":[],"mappings":"AAGA,OAAO,EAAE,iBAAiB,EAAE,MAAM,+BAA+B,CAAA;AAKjE,eAAO,MAAM,OAAO,GAAU,MAAM,MAAM,KAAG,OAAO,CAAC,MAAM,CAU1D,CAAA;AAKD,eAAO,MAAM,QAAQ,kCAsBpB,CAAA"}
